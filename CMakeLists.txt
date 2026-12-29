@@ -2,7 +2,10 @@ cmake_minimum_required(VERSION 3.16)
 
 project(field_of_N LANGUAGES CXX)
 
-add_library(bijection src/bijection.cpp src/arithmetic.cpp)
+add_library(bijection
+    src/bijection.cpp
+    src/arithmetic.cpp
+    src/field_operations.cpp)
 target_include_directories(bijection PUBLIC include)
 target_compile_features(bijection PUBLIC cxx_std_17)
 
